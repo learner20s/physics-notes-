@@ -236,3 +236,6 @@ elif page == "🧠 Quick Brain Check (Quiz)":
                   ["0° (sideways)", "45° (diagonal)", "90° (normal/perpendicular)"])
     if st.button("Check Answer 2"):
         if q2 == "90° (normal/perpendicular)":
+            st.success("🔥 Nailed it! 90° wastes zero movement sideways.")
+        else:
+            st.error("Try again! Any angle other than 90° wastes part of your step moving sideways.")
